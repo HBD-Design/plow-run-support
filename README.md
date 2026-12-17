@@ -1,6 +1,8 @@
 # Plow Run Solo
 
-**Snow plow routes, service records and billing for independent owner-operators.** Built for iPhone by HBD Design. Planned for a free launch in Canada.
+**Snow plow routes, service records and billing for independent owner-operators.** Built for iPhone by HBD Design.
+
+**Planned Canadian launch price is $1.99 CAD** — one-time purchase, no subscription.
 
 [Support guide](https://hbd-design.github.io/plow-run-support/) · [Privacy policy](https://hbd-design.github.io/plow-run-support/privacy.html) · [Email HBD Design](mailto:hbddesign.apps@gmail.com)
 
